@@ -4,26 +4,20 @@
 
 ![Превью десктопной версии](docs/preview-desktop.jpg)
 
-## Демо
-
-Проект уже запущен локально:
-
-**http://127.0.0.1:5177/**
-
-Папка проекта:
-
-```text
-C:\Users\Bhhhh\Documents\deepseek-harness\default-workspace\vesna-vsegda
-```
+**Репозиторий:** [github.com/hihihaha-143/flower](https://github.com/hihihaha-143/flower)
 
 ## Запуск
 
+Клонируйте репозиторий и установите зависимости:
+
 ```bash
+git clone https://github.com/hihihaha-143/flower.git
+cd flower
 npm install
 npm run dev
 ```
 
-После запуска откройте `http://127.0.0.1:5177/`.
+Vite выведет адрес локального сервера в терминале — по умолчанию `http://localhost:5177/`.
 
 Сборка и просмотр production-версии:
 
@@ -32,7 +26,7 @@ npm run build
 npm run preview
 ```
 
-Preview-сервер поднимется на `http://127.0.0.1:4177/`.
+Preview-сервер будет доступен по адресу, который выведет Vite в терминале.
 
 ## Стек
 
